@@ -25,6 +25,7 @@ CushyStorage eliminates the complexity of Android data persistence by providing 
     <img src="./assets/u2_cushystorage_screenshot_09.png" width="30%" alt="" />
 </p>
 
+
 > Tip: Use the interactive demo in the :app module to see these features in action.
 
 ---
