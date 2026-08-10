@@ -9,14 +9,14 @@ android {
 
     // Downgraded to 35 for maximum compatibility with existing projects
     //noinspection GradleDependency
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "pro.udeedit.devtools.cushystorage.demo"
         minSdk = 24
         //noinspection OldTargetApi
-        targetSdk = 35
-        versionCode = 4
+        targetSdk = 36
+        versionCode = 5
         versionName = "1.1.0 lib 1.0.3"
 
         // vc3 (1.0.3) - Stable Release (Compatible & Test-Safe)
