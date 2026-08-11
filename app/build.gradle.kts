@@ -16,7 +16,7 @@ android {
         minSdk = 24
         //noinspection OldTargetApi
         targetSdk = 36
-        versionCode = 5
+        versionCode = 6
         versionName = "1.1.0 lib 1.0.3"
 
         // vc3 (1.0.3) - Stable Release (Compatible & Test-Safe)
